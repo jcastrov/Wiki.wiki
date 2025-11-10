@@ -1,3 +1,5 @@
+# WIP 🚧 
+
 ## Plugins I use
 You can click on every link to view 
 ### [**Git**](https://github.com/Vinzent03/obsidian-git)
@@ -9,6 +11,7 @@ Reduces the file size of images.
 ### [**Novel Word Count**](https://github.com/isaaclyman/novel-word-count-obsidian)
 Tracks the disk size of your files. If you use Git with your vault, I recommend adding the `data.json` of this plugin in your `.gitignore`.
 ```
+.obsidian/plugins/novel-word-count/data.json
 ```
 
  This plugins requite
