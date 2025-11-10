@@ -1,0 +1,91 @@
+> [!TIP]
+> Open this guide on your iOS device for a better experience
+
+There are some apps on iOS that allow us to have a Git repo on the device. However, most of those apps are not free or have limited functionality. At the end of this guide, you will learn how to sync your Obsidian vault with GitHub on your device for free.
+
+### 1. Prepare your repo
+It's fine if your repo is new, or if it already has the `.obsidian` directory with some files. Just add these lines to the `.gitignore` file:
+```bash
+.obsidian/community-plugins.json
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
+.obsidian/themes/*/manifest.json
+.obsidian/themes/*/theme.css
+```
+
+### 2. Install the Obsidian app
+  > [!NOTE]
+  > For the sake of this guide, the name of the vault is `my-vault`.
+
+1. Download [Obsidian](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) from the App Store.
+2. Open Obsidian app, click on "Create a vault" -> "Continue without sync", and give any name to your vault.ℹ️ *This automatically creates a new directory with the name of your vault and a sub-directory:* `.obsidian`. 
+  
+
+### 3. Set up Git and Obsidian
+1. Download [iSH Shell](https://apps.apple.com/us/app/ish-shell/id1436902243) from the App Store.
+2. Open iSH Shell app and install Git by running the following command:
+    ```
+    apk add git
+    ```
+3. Make a new directory (The name can be different from your vault)
+    ```
+    mkdir my-vault
+    ```
+4. Change the current directory to the one you just created
+    ```
+    cd my-vault
+    ```
+5. Connect the Obsidian vault with your repository. ⚠️ The two `. .` are important.
+    ```
+    mount -t ios-unsafe . . 
+    ```
+    
+6. Select the vault directory by tapping on Obsidian directory, then `my-vault` and then on "Open" at the top right.
+7. Remove the `.obsidian` directory.
+    ```
+    rm -r .obsidian
+    ```
+8. Clone your repository in the current directory. Replace `<token>` with the GitHub token you generated. ⚠️ Don't forget to add the `.` at the end.
+    ```
+    git clone https://<token>@github.com/<username>/<repo>.git .
+    ```
+9. Mark the repo as safe. Be sure to use the absolute path
+    ```
+    git config --global --add safe.directory /root/my-vault
+    ```
+10. Set your name
+    ```
+    git config user.name "Your Name"
+    ```
+11. Set your email
+    ```
+    git config user.email "your_email@example.com"
+    ```
+
+### 4. Using the Obsidian Git plugin to sync changes
+1. Open Obsidian app, go to the Settings by clicking on the top left button to show the left sidebar, and then click on the gear ⚙️.
+2. Turn on the community plugins by clicking "Community plugins" in the settings, and then on "Turn..." 🚧
+
+## Troubleshooting
+
+### Git commands stuck forever on iSH
+Restart iSH, then reconnect the Obsidian vault directory again with your Git directory again:
+```
+mount -t ios-unsafe . . 
+```
+Unfortunately this works only during the current terminal session. I wish I can find a better solution for this issue.
+
+### Cannot move or delete my repo (`"Resource busy"`)
+If you see `"Resource busy"` while you are moving or deleting your git repo, probably your repo is still connected with your Obsidian vault. You need to disconnect them first, and then try again
+```
+umount my-vault
+```
+
+## References
+- [Syncing Obsidian across Multiple Devices Using Git and/or Syncthing for Free | Dev Avatar](https://devavatar.com/posts/syncing-obsidian-for-free-empower-your-workflow-on-any-device/)
+- [Sync your notes across devices - Obsidian Help](https://help.obsidian.md/sync-notes)
+- [Git Commands Stuck Forever (Solution) | GitHub](https://github.com/ish-app/ish/issues/1640#issuecomment-1694415086)
+    
