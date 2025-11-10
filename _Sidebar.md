@@ -17,11 +17,11 @@
 8. [[Type Assertions]]
 9. [[Literal Types]]
 10. [[null and undefined]]
-11. Narrowing
+11. **Narrowing**
     - [[Narrowing Unions]]
     - [[Discriminated Unions]]
     - [[never]]
-12. Creating Types from Types
+12. **Creating Types from Types**
     - [[Generics]]
     - [[keyof and typeof]]
 13. [[Common Built‐in and Utility Types]]
