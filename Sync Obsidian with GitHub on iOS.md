@@ -48,7 +48,8 @@ It's fine if your repo is new, or if it already has the `.obsidian` directory wi
     ```
     rm -r .obsidian
     ```
-8. Clone your repository in the current directory. Replace `<token>` with the GitHub token you generated. ⚠️ Don't forget to add the `.` at the end.
+8. Generate an access token. (See [[GitHub access tokens]] for more details)
+9. Clone your repository in the current directory. Replace `<token>` with the GitHub token you generated. ⚠️ Don't forget to add the `.` at the end.
     ```
     git clone https://<token>@github.com/<username>/<repo>.git .
     ```
