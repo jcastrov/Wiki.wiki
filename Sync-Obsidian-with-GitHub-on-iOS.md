@@ -40,12 +40,12 @@ It's fine if your repo is new, or if it already has the `.obsidian` directory wi
     ```
     cd my-vault
     ```
-5. Connect the Obsidian vault with your repository. ⚠️ The two `. .` are important.
+5. Connect the Obsidian vault with your repository. This command will open Finder to select a directory. ⚠️ The two `. .` are important.
     ```
     mount -t ios-unsafe . . 
     ```
     
-6. Select the vault directory by tapping on Obsidian directory, then `my-vault` and then on "Open" at the top right.
+6. In the Locations section, select **On my iPhone/iPad** then the **Obsidian** directory, tap on `my-vault` and then on "Open" at the top right.
 7. Remove the `.obsidian` directory.
     ```
     rm -r .obsidian
