@@ -14,6 +14,8 @@ It's fine if your repo is new, or if it already has the `.obsidian` directory wi
 .obsidian/plugins/*/styles.css
 .obsidian/themes/*/manifest.json
 .obsidian/themes/*/theme.css
+.trash
+.DS_Store
 ```
 
 ### 2. Install the Obsidian app
