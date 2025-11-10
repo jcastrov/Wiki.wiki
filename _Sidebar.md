@@ -5,7 +5,7 @@
 ### Obsidian
 - [[Sync Obsidian with GitHub on iOS]]
 
-### TypeScript-crash-course
+### TypeScript
 1. [[What is TypeScript, and why you should use it]]
 2. [[Quick setup]]
 3. [[Inference and type annotations]]
