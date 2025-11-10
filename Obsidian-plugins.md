@@ -1,6 +1,23 @@
-- [**Git**](https://github.com/Vinzent03/obsidian-git): Syncs changes without the terminal. It pulls changes automatically every time the app is opened.
-- [**Pretty Properties**](https://github.com/[anareaty/pretty-properties](https://github.com/anareaty/pretty-properties)): Adds side images, banners and icons.
-- [**Image Converter**](https://github.com/xRyul/obsidian-image-converter): Reduces size on disk of images when I add them to my notes.
-- [**Novel Word Count**](https://github.com/isaaclyman/novel-word-count-obsidian): Shows the size on disk of all files in the file explorer. If you use have storage issues, I recommend running some extra steps.
-- [**Sync Graph Settings**](https://obsidian.md/plugins?id=sync-graph-settings): Syncs global graph settings (like color groups) to local graphs.
-- [**Tag Wrangler**](https://github.com/pjeby/tag-wrangler): Rename, merge, toggle, and search tags from the Obsidian tag pane
+### Git
+Syncs changes without the terminal. It pulls changes automatically every time the app is opened.
+<br>[`GitHub repository`](https://github.com/Vinzent03/obsidian-git) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=obsidian-git) 
+
+### Pretty Properties
+Adds side images, banners and icons.
+<br>[`GitHub repository`](https://github.com/[anareaty/pretty-properties) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=pretty-properties) 
+
+### Image Converter
+Reduces size on disk of images when they are added to a note.
+<br>[`GitHub repository`](https://github.com/xRyul/obsidian-image-converter) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=image-converter) 
+
+### Novel Word Count
+Shows the size on disk of all files in the file explorer. If you have storage issues, I recommend running some extra steps.
+<br>[`GitHub repository`](https://github.com/isaaclyman/novel-word-count-obsidian) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=novel-word-count) 
+
+### Sync Graph Settings
+Syncs global graph settings (like color groups) to local graphs.
+<br>[`GitHub repository`](https://github.com/Xallt/sync-graph-settings) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=sync-graph-settings) 
+
+### Tag Wrangler
+Rename, merge, toggle, and search tags from the Obsidian tag pane
+<br>[`GitHub repository`](https://github.com/pjeby/tag-wrangler) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=tag-wrangler) 
