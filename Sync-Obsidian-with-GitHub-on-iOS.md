@@ -45,7 +45,7 @@ It's fine if your repo is new, or if it already has the `.obsidian` directory wi
     mount -t ios-unsafe . . 
     ```
     
-6. In the Locations section, select **On my iPhone/iPad** then the **Obsidian** directory, tap on `my-vault` and then on "Open" at the top right.
+6. In the Locations section, select **On my iPhone/iPad** then the **Obsidian** directory, and finally `my-vault`. ⚠️ Before tapping on Open at the top right, be sure you see “Folder is Empty”
 7. Remove the `.obsidian` directory.
     ```
     rm -r .obsidian
