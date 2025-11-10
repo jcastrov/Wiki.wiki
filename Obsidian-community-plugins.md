@@ -1,3 +1,4 @@
+## Plugins I have installed
 ### Git
 Syncs changes without the terminal. It pulls changes automatically every time the app is opened.
 <br>[`GitHub repository`](https://github.com/Vinzent03/obsidian-git) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=obsidian-git) 
@@ -21,3 +22,6 @@ Syncs global graph settings (like color groups) to local graphs.
 ### Tag Wrangler
 Rename, merge, toggle, and search tags from the Obsidian tag pane
 <br>[`GitHub repository`](https://github.com/pjeby/tag-wrangler) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=tag-wrangler) 
+
+## Plugin recommendations
+
