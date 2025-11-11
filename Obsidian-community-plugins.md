@@ -4,7 +4,7 @@
 <br>[`GitHub repository`](https://github.com/Vinzent03/obsidian-git) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=obsidian-git) 
 
 1. **Pretty Properties**
-<br>*Adds side images, banners and icons.*
+<br>*Adds side images, banners, and icons.*
 <br>[`GitHub repository`](https://github.com/[anareaty/pretty-properties) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=pretty-properties) 
 
 1. **Image Converter**
@@ -12,7 +12,7 @@
 <br>[`GitHub repository`](https://github.com/xRyul/obsidian-image-converter) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=image-converter) 
 
 1. **Novel Word Count**
-<br>*Shows the size on disk of all files in the file explorer. If you have storage issues, I recommend running some extra steps.*
+<br>*Shows the size on disk of all files in the file explorer. If you use Git, I recommend you look at this article: [[Optimizing-Novel-Word-Count-Plugin-for-Git-Users]].*
 <br>[`GitHub repository`](https://github.com/isaaclyman/novel-word-count-obsidian) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=novel-word-count) 
 
 1. **Sync Graph Settings**
