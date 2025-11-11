@@ -5,6 +5,7 @@
 ### Obsidian
 - [[Sync-Obsidian-with-GitHub-on-iOS]]
 - [[Obsidian-community-plugins]]
+- [[Novel-Word-Count]]
 
 ### TypeScript
 1. [[What is TypeScript, and why you should use it]]
