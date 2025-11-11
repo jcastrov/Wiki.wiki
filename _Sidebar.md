@@ -4,7 +4,7 @@
 
 ### Obsidian
 - [[Sync-Obsidian-with-GitHub-on-iOS]]
-- [[Obsidian community plugins]]
+- [[Obsidian-community-plugins]]
 
 ### TypeScript
 1. [[What is TypeScript, and why you should use it]]
