@@ -76,12 +76,16 @@ It's fine if your repo is new, or if it already has the `.obsidian` directory wi
 
 
 ### 5. Testing your vault with Git
-1. Create a note on your device. 
-2. Open the Obsidian menu by hiding the keyboard and then tap on the the button with three lines at the bottom right.
-3. Tap on **Open Git Source control** to see the modified files.
-4. Click on the arrow-up button to commit and sync your changes.
-5. adds all your modified files, commit them with a default message and push them to your repo.
-6. If you see your file created from your device on your repo, congratulations, now your vault is synced with Git on your iOS device. For more details about how to use the Git plugin, check the [Git plugin documentation](https://publish.obsidian.md/git-doc/Start+here)
+Create a note on your device, then
+#### If your device is an iPhone
+1. Open the Obsidian menu by hiding the keyboard and then tap on the the button with three lines at the bottom right.
+1. Tap on **Open Git Source control** to see the modified files.
+1. Click on the arrow-up button to commit and sync your changes.
+
+#### If your device is an iPad
+TODO
+
+If you see your file created from your device on your repo, congratulations, now your vault is synced with Git on your iOS device. For more details about how to use the Git plugin, check the [Git plugin documentation](https://publish.obsidian.md/git-doc/Start+here)
 
 
 ## Troubleshooting
