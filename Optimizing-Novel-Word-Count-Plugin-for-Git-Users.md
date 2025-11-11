@@ -20,18 +20,18 @@ For Git users, add the plugin's data file to your .gitignore:
 - Keep notes on your preferred settings for easy restoration
 - This approach works well for most users
 
-### Advanced Solution: Semi-Automated Settings Restoration
-If you prefer automated settings management and have coding experience:
-
-1. Create Script File here: `.obsidian\scripts\setNovelWordCountSettings.js`
-1. Copy content from [[setNovelWordCountSettings.js]] and modify the `settings` with your preferences.
-1. Open Obsidian, and reveal the Developer tools with `Ctrl/Cmd + Shift + I`
-1. Click on the Console tab, and run the script:
+### Restoring the Plugin Settings (Advanced)
+Once Novel Word Count is installed:
+1. In your Obsidian vault, create a new JavaScript file inside the `.obsidian` folder. For this guide, let’s name it: `.obsidian/scripts/setNovelWordCountSettings.js`
+1. Open [[setNovelWordCountSettings.js]] and copy its entire content into the new file you just created.
+This script includes my preferred plugin settings, feel free to adjust yours by editing the `settings` constant.
+1. Open Obsidian, then show the Developer Tools by pressing `Ctrl/Cmd + Shift + I`.
+1. Go to the Console tab and run the following command:
     ```js
     eval(await app.vault.adapter.read('.obsidian/scripts/setNovelWordCountSettings.js'))
     ```
-1. A modal shows up, and some log entries are displayed. If you see warnings, probably it's because the settings you specified in the script don't exist. If no warnings nor errors were displayed, click on OK.
+1. A confirmation modal will appear, and some messages will be logged in the console.
+    - Warnings may appear if your script includes settings that don’t exist.
+    - If no warnings or errors appear, click OK to apply the settings.
 
-And that's it! Now you should see the file details in the file explorer.
-
-Note: The advanced method requires manual script execution when setting up new devices, but preserves your preferences without bloating your repository.
+That’s it! You should now see the updated file details in the file explorer.
