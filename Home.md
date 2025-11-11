@@ -3,7 +3,8 @@
 - [[Set-up-GitHub-with-SSH-on-iOS]]
 
 ### Obsidian
-- [[Sync Obsidian with GitHub on iOS]]
+- [[Sync-Obsidian-with-GitHub-on-iOS]]
+- [[Obsidian-community-plugins]]
 
 ### TypeScript
 1. [[What is TypeScript, and why you should use it]]
