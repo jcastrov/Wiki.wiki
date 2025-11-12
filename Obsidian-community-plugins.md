@@ -12,7 +12,8 @@
 <br>[`GitHub repository`](https://github.com/xRyul/obsidian-image-converter) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=image-converter) 
 
 1. **Novel Word Count**
-<br>*Shows the size on disk of all files in the file explorer. If you use Git, I recommend you look at this article: [[Optimizing-Novel-Word-Count-Plugin-for-Git-Users]].*
+<br>*Shows the size on disk of all files in the file explorer.*
+<br>ℹ️ If you use Git, I recommend you this article: [[Optimizing-Novel-Word-Count-Plugin-for-Git-Users]].
 <br>[`GitHub repository`](https://github.com/isaaclyman/novel-word-count-obsidian) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=novel-word-count) 
 
 1. **Sync Graph Settings**
