@@ -5,7 +5,7 @@
 
 1. **Pretty Properties**
 <br>*Adds side images, banners, and icons.*
-<br>[`GitHub repository`](https://github.com/[anareaty/pretty-properties) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=pretty-properties) 
+<br>[`GitHub repository`](https://github.com/anareaty/pretty-properties) **|** ⬇️[`Add this plugin to your vault`](https://obsidian.md/plugins?id=pretty-properties) 
 
 1. **Image Converter**
 <br>*Reduces size on disk of images when they are added to a note.*
