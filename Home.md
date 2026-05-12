@@ -31,3 +31,6 @@
 15. [[Avoid using Object or {}]]
 16. [[Ignoring TypeScript errors]]
 17. [[TypeScript resources]]
+
+## Web development
+- [[The LocalStorage Migrator Guide]]
